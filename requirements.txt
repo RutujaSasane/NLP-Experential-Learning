@@ -1,0 +1,8 @@
+streamlit==1.31.0
+transformers==4.37.2
+torch==2.2.0
+PyPDF2==3.0.1
+nltk==3.8.1
+sentencepiece==0.1.99
+protobuf==4.25.2
+accelerate>=0.20.0
